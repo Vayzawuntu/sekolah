@@ -9,8 +9,9 @@ if (!isset($_SESSION["ssLogin"])) {
 require_once "../config.php";
 
 $title = "Tambah User - SMP PGRI 363 Pondok Petir";
-require_once "../template/header.php";
 require_once "../template/navbar.php";
+
+require_once "../template/header.php";
 require_once "../template/sidebar.php";
 
 // Alert message
@@ -88,6 +89,8 @@ $alert = match($msg) {
             </form>
         </div>
     </main>
+<?php require_once "../template/footer.php"; ?>
+
 </div>
 
 <script>
@@ -102,4 +105,3 @@ $alert = match($msg) {
     }
 </script>
 
-<?php require_once "../template/footer.php"; ?>

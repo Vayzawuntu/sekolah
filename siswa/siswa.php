@@ -12,9 +12,8 @@ $title = "Siswa - SMP PGRI 363";
 
 // Cek role admin secara aman
 $isAdmin = isset($_SESSION['ssJabatan']) && $_SESSION['ssJabatan'] === 'admin';
-
-require_once '../template/header.php';
 require_once '../template/navbar.php';
+require_once '../template/header.php';
 require_once '../template/sidebar.php';
 ?>
 
@@ -107,9 +106,10 @@ require_once '../template/sidebar.php';
             </div>
         </div>
     </main>
+<?php require_once '../template/footer.php'; ?>
+
 </div>
 
-<?php require_once '../template/footer.php'; ?>
 
 <!-- DataTables JS -->
 <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>

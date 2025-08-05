@@ -25,8 +25,8 @@ if ($isAdmin && isset($_POST['simpan'])) {
 }
 
 $title = "Mata Pelajaran - SMP PGRI 363";
-require_once '../template/header.php';
 require_once '../template/navbar.php';
+require_once '../template/header.php';
 require_once '../template/sidebar.php';
 
 // Pagination dan Search

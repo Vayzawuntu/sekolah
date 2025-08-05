@@ -25,3 +25,6 @@
     <!-- ✅ Custom Styles -->
     <link href="<?= $main_url ?>asset/sb-admin/css/styles.css" rel="stylesheet">
 </head>
+
+<body>
+    <div id="layoutSidenav">

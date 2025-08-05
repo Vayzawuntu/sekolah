@@ -9,8 +9,8 @@ if (!isset($_SESSION['ssLogin'])) {
 require_once '../config.php';
 
 $title = "Data Ujian - SMP PGRI 363";
-require_once '../template/header.php';
 require_once '../template/navbar.php';
+require_once '../template/header.php';
 require_once '../template/sidebar.php';
 ?>
 
@@ -58,6 +58,7 @@ require_once '../template/sidebar.php';
 
         </div>
     </main>
+<?php require_once '../template/footer.php'; ?>
+
 </div>
 
-<?php require_once '../template/footer.php'; ?>

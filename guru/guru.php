@@ -8,8 +8,8 @@ if (!isset($_SESSION["ssLogin"])) {
 
 require_once '../config.php';
 $title = "Guru - SMP PGRI 363";
-require_once '../template/header.php';
 require_once '../template/navbar.php';
+require_once '../template/header.php';
 require_once '../template/sidebar.php';
 ?>
 

@@ -12,7 +12,7 @@ if (!isset($_SESSION["ssUser"])) {
 }
 
 $username = $_SESSION["ssUser"];
-$queryUser = mysqli_query($koneksi, "SELECT * FROM tbl_user WHERE username = '$username'") 
+$queryUser = mysqli_query($koneksi, "SELECT * FROM tbl_user WHERE username = '$username'")
     or die("Query gagal: " . mysqli_error($koneksi));
 $profile = mysqli_fetch_array($queryUser);
 $gambar = !empty($profile['gambar']) ? $profile['gambar'] : 'user.png';
@@ -37,13 +37,16 @@ $gambar = !empty($profile['gambar']) ? $profile['gambar'] : 'user.png';
     <!-- User Dropdown -->
     <ul class="navbar-nav ms-auto ms-md-0 me-3 me-lg-4">
         <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
                 <i class="fas fa-user fa-fw"></i>
             </a>
             <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
                 <li><a class="dropdown-item" data-bs-toggle="modal" href="#mdlProfileUser">Profile User</a></li>
                 <li><a class="dropdown-item" href="<?= $main_url ?>school/profile-sekolah.php">Profile Sekolah</a></li>
-                <li><hr class="dropdown-divider" /></li>
+                <li>
+                    <hr class="dropdown-divider" />
+                </li>
                 <li><a class="dropdown-item" href="<?= $main_url ?>auth/logout.php">Logout</a></li>
             </ul>
         </li>
@@ -62,7 +65,8 @@ $gambar = !empty($profile['gambar']) ? $profile['gambar'] : 'user.png';
                 <div class="card mb-3 border-0" style="max-width: 540px;">
                     <div class="row g-0">
                         <div class="col-md-4">
-                            <img src="<?= $main_url ?>asset/image/<?= $gambar ?>" class="img-fluid rounded-start" alt="gambar user">
+                            <img src="<?= $main_url ?>asset/image/<?= $gambar ?>" class="img-fluid rounded-start"
+                                alt="gambar user">
                         </div>
                         <div class="col-md-8">
                             <div class="card-body">
@@ -71,19 +75,23 @@ $gambar = !empty($profile['gambar']) ? $profile['gambar'] : 'user.png';
                                 <div class="row">
                                     <label for="nama" class="col-sm-3 col-form-label">Nama</label>
                                     <div class="col-sm-9">
-                                        <input type="text" readonly class="form-control border-0 bg-transparent" id="nama" value=": <?= $profile['nama'] ?>" readonly>
+                                        <input type="text" readonly class="form-control border-0 bg-transparent"
+                                            id="nama" value=": <?= $profile['nama'] ?>" readonly>
                                     </div>
                                 </div>
                                 <div class="row">
                                     <label for="jabatan" class="col-sm-3 col-form-label pe-0">Jabatan</label>
                                     <div class="col-sm-9">
-                                        <input type="text" readonly class="form-control border-0 bg-transparent" id="jabatan" value=": <?= $profile['jabatan'] ?>" readonly>
+                                        <input type="text" readonly class="form-control border-0 bg-transparent"
+                                            id="jabatan" value=": <?= $profile['jabatan'] ?>" readonly>
                                     </div>
                                 </div>
                                 <div class="row">
                                     <label for="alamat" class="col-sm-3 col-form-label pe-0">Alamat</label>
                                     <div class="col-sm-9">
-                                        <textarea id="alamat" cols="30" rows="2" class="form-control border-0 bg-transparent"readonly>: <?= $profile['alamat']?></textarea>
+                                        <textarea id="alamat" cols="30" rows="2"
+                                            class="form-control border-0 bg-transparent"
+                                            readonly>: <?= $profile['alamat'] ?></textarea>
                                     </div>
                                 </div>
                             </div>

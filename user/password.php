@@ -14,8 +14,8 @@ if (!isset($_SESSION["ssLogin"])) {
 require_once "../config.php";
 
 $title = "Ganti Password - SMP PGRI 363";
-require_once "../template/header.php";
 require_once "../template/navbar.php";
+require_once "../template/header.php";
 require_once "../template/sidebar.php";
 
 $msg = isset($_GET['msg']) ? $_GET['msg'] : '';
@@ -88,9 +88,11 @@ if ($msg == 'updated') {
                     </div>
                 </div>
             </form>
-
         </div>
+
     </main>
+    
+    <?php require_once "../template/footer.php"; ?>
+
 </div>
 
-<?php require_once "../template/footer.php"; ?>
