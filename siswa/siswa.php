@@ -29,8 +29,9 @@ require_once '../template/sidebar.php';
                 <li class="breadcrumb-item active">Siswa</li>
             </ol>
 
-            <div class="card mx-4 mb-4 w-100">
+            <div class="card mx-4 mb-4">
                 <div class="card-header">
+                    <i class="fa-solid fa-list"></i> Data Siswa
                     <?php if ($isAdmin): ?>
                     <a href="<?= $main_url ?>/siswa/add-siswa.php" class="btn btn-sm btn-primary float-end">
                         <i class="fa-solid fa-plus"></i> Tambah Siswa
@@ -106,8 +107,8 @@ require_once '../template/sidebar.php';
             </div>
         </div>
     </main>
-<?php require_once '../template/footer.php'; ?>
 
+<?php require_once '../template/footer.php'; ?>
 </div>
 
 

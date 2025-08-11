@@ -12,9 +12,20 @@ if (isset($_POST['login'])) {
 
     if ($query && mysqli_num_rows($query) === 1) {
         $user = mysqli_fetch_assoc($query);
+        
+// $hash = password_hash("admin123", PASSWORD_DEFAULT);
+// echo $hash;
+
+
+// var_dump($password);
+// var_dump($user['password']);
+// var_dump(password_verify($password, $user['password']));
+// die();
 
         // Cek password (jika plain text)
-        if ($password === $user['password']) {
+        // Cek password (pakai hash verify)
+        if (password_verify($password, $user['password'])) {
+
 
             // Cek kesesuaian role dengan jabatan di DB
             if ($role === strtolower($user['jabatan'])) {

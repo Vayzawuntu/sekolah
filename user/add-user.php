@@ -10,7 +10,6 @@ require_once "../config.php";
 
 $title = "Tambah User - SMP PGRI 363 Pondok Petir";
 require_once "../template/navbar.php";
-
 require_once "../template/header.php";
 require_once "../template/sidebar.php";
 

@@ -25,22 +25,23 @@ if (isset($_POST['simpan'])) {
     }
 
     $data = mysqli_fetch_array($queryUser);
+        var_dump($newPass);
 
     // Untuk sementara, jika password belum di-hash, bandingkan biasa
     // Gantilah ini jika nanti semua password sudah di-hash
-    if ($newPass != $confPass) {
-        header("location:password.php?msg=err1");
-        exit();
-    }
+    // if ($newPass != $confPass) {
+    //     header("location:password.php?msg=err1");
+    //     exit();
+    // }
 
- if (!password_verify($curPass, $data['password'])) {
+    if (!password_verify($curPass, $data['password'])) {
 
         header("location:password.php?msg=err2");
         exit();
     }
 
     // Simpan password baru (optional: hash jika ingin lebih aman)
-    $passBaru = password_hash($newPass, PASSWORD_DEFAULT); // direkomendasikan pakai hash
+    $passBaru = password_hash( $newPass, PASSWORD_DEFAULT); // direkomendasikan pakai hash
     mysqli_query($koneksi, "UPDATE tbl_user SET password = '$passBaru' WHERE username = '$userName'");
 
     header("location:password.php?msg=updated");
